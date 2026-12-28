@@ -40,3 +40,7 @@ cd backend && pytest
 
 ## Git workflow
 Use feature branches (feature/solar-form, feature/gemini-integration, ...), meaningful commits (feat:, fix:, docs:), push branch, open PR into main.
+
+## Screenshots
+
+Demo result screenshot will be added here.
